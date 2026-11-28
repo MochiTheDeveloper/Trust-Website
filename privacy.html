@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy – Trust</title>
+<meta name="description" content="What Trust stores, what it sends and what it never collects.">
+<meta name="theme-color" content="#1d1d1d">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/trust.png" alt="Trust logo"><span>Trust Browser</span></a>
+    <nav class="nav"><a href="features.html">Features</a><a href="download.html">Download</a><a href="privacy.html" aria-current="page">Privacy</a><a href="faq.html">FAQ</a></nav>
+    <a class="btn btn-cream" href="download.html">Download <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</header>
+<main>
+
+<section class="phead">
+  <div class="wrap">
+    <h1 class="display">your data, <em>yours</em></h1>
+    <p>Trust has no accounts, no analytics and no servers of its own. What you do in Trust stays on your PC.</p>
+  </div>
+</section>
+<section class="band" style="padding-top:50px">
+  <div class="wrap">
+    <div class="zeros">
+      <div><strong>0</strong><span>accounts to create</span></div>
+      <div><strong>0</strong><span>analytics or usage reports</span></div>
+      <div><strong>0</strong><span>Trust servers your data goes to</span></div>
+    </div>
+    <div class="prose">
+      <h2>What Trust stores</h2>
+      <p>Everything is saved on your own PC in <code>%LocalAppData%\Trust</code>: profiles, settings, tabs, history, favorites, your start page and Trust AI chats.</p>
+      <ul>
+        <li>Passwords are encrypted with your master password (Argon2id) and Windows' data protection. Without the master password they can't be read.</li>
+        <li>Each space keeps its own cookies and logins.</li>
+        <li>Private tabs save nothing to disk.</li>
+      </ul>
+      <h2>What Trust never does</h2>
+      <ul>
+        <li>No account and no sign-in.</li>
+        <li>No analytics, usage statistics or crash reports.</li>
+        <li>No ads and no selling of data. There's nothing to sell.</li>
+        <li>Typing sounds only notice that a key was pressed. Trust never reads or saves what you type.</li>
+      </ul>
+      <h2>When Trust talks to other services</h2>
+      <p>Apart from the websites you visit, Trust only connects to these, and only for the feature named:</p>
+      <div class="svc">
+        <div><strong>Trust Guard lists</strong><span>Once a day Trust downloads public lists of phishing, malware and scam sites (Phishing Army, URLhaus, Scam Blocklist). Addresses are checked on your PC and never sent anywhere.</span></div>
+        <div><strong>Password checkup</strong><span>To check for breaches, only the first 5 characters of the password's SHA-1 hash go to Have I Been Pwned. The password never leaves your PC.</span></div>
+        <div><strong>Trust AI</strong><span>Your messages are sent to Pollinations to get an answer. Don't share private information with the AI.</span></div>
+        <div><strong>VPN</strong><span>If you turn it on, your traffic goes through Cloudflare WARP or the Tor network. The needed tools are downloaded from their official sources.</span></div>
+        <div><strong>Extensions</strong><span>When you add one from the Chrome Web Store, it's downloaded from Google.</span></div>
+        <div><strong>SmartScreen</strong><span>Microsoft's check for harmful sites and files is on by default and can be turned off in Settings.</span></div>
+      </div>
+      <h2>The web engine</h2>
+      <p>Trust shows pages with Microsoft Edge WebView2, which is part of Windows. Trust turns on tracking prevention and turns off Chromium's own password saving, but WebView2 itself is made and updated by Microsoft.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/trust.png" alt=""><span>Trust Browser</span></a>
+        <p>A fast, calm and private browser for Windows. Made by MochiTheDev.</p>
+      </div>
+      <div><h4>Browser</h4><ul><li><a href="features.html">Features</a></li><li><a href="index.html#speed">Speed</a></li><li><a href="features.html#protection">Protection</a></li><li><a href="features.html#ai">Trust AI</a></li></ul></div>
+      <div><h4>Get Trust</h4><ul><li><a href="download.html">Download</a></li><li><a href="download.html#install">Install</a></li><li><a href="download.html#uninstall">Uninstall</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="https://github.com/MochiTheDeveloper/Trust/blob/main/TERMS.md">Terms of Service</a></li><li><a href="features.html#keys">Shortcuts</a></li></ul></div>
+    </div>
+    <div class="base"><span>© MochiTheDev · Trust 1.0</span><span>Not affiliated with Google, Microsoft or Mozilla.</span></div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
